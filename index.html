@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Love Chat ❤️</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffe6f0;
+      padding: 20px;
+    }
+
+    #chat {
+      height: 400px;
+      overflow-y: auto;
+      background: white;
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      margin-bottom: 10px;
+    }
+
+    input {
+      width: 75%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      padding: 10px 15px;
+      background: pink;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: hotpink;
+      color: white;
+    }
+
+    .msg {
+      padding: 8px;
+      margin: 5px 0;
+      background: #ffd1e3;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>❤️ Love Chat</h2>
+
+  <div id="chat"></div>
+
+  <input type="text" id="message" placeholder="Type message...">
+  <button onclick="sendMessage()">Send</button>
+
+  <!-- Firebase JavaScript -->
+  <script type="module" src="script.js"></script>
+
+</body>
+</html>
